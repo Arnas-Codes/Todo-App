@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;700&display=swap");
+
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Josefin Sans", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.2s ease;
+}
+
+input,
+button,
+textarea {
+  font: inherit;
+}
+
+
+:root {
+  /* core */
+  --bg: hsl(235, 33%, 93%);
+  --surface: #ffffff;
+  --divBg: #ffffff; 
+  --Navy: hsl(235, 24%, 19%);
+  --h1: hsl(0, 0%, 100%);
+  --text: hsl(235, 19%, 35%);
+  --text-muted: hsl(236, 9%, 61%);
+  --border: hsl(233, 11%, 84%);
+
+  /* brand */
+  --primary: hsl(220, 98%, 61%);
+
+  /* effects */
+  --accent-soft: hsl(234, 39%, 85%);
+  --gradient-start: hsl(192, 100%, 67%);
+  --gradient-end: hsl(280, 87%, 65%);
+}
+
+.dark {
+  --bg: hsl(235, 21%, 11%);
+  --divBg: hsl(235, 24%, 19%); 
+  --surface: hsl(235, 24%, 19%);
+  --text: hsl(234, 39%, 85%);
+  --text-muted: hsl(234, 11%, 52%);
+  --border: hsl(235, 19%, 35%);
+}
+
+.surface {
+  background: var(--surface);
+}
